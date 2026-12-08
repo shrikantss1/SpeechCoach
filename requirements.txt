@@ -1,0 +1,10 @@
+faster-whisper
+sounddevice
+soundfile
+numpy
+typer
+rich
+av<19  # 19.x breaks faster-whisper 1.2.1
+praat-parselmouth
+google-genai
+python-dotenv

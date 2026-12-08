@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Voice recordings (personal data)
+recordings/
+
+# Coaching reports (personal data)
+reports/
